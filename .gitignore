@@ -23,3 +23,7 @@ checkpoints/Train_UCSDped2_History
 checkpoints/Train_UCSDped2_History
 checkpoints/Train_UCSDped2_History
 checkpoints/Train_UCSDped2_History
+
+# Python bytecode
+__pycache__/
+*.pyc
